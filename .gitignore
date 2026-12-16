@@ -1,0 +1,9 @@
+__pycache__/
+*.csv
+.cache_*
+key.txt.local
+wa-auth/
+inboxes.txt
+leads.csv
+sent.txt
+node_modules/
